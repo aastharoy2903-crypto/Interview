@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   BarChart3,
@@ -120,7 +121,7 @@ export const InsightsPage: React.FC = () => {
           Hiring Quality & Process Health
         </h1>
         <p className="text-[14px] text-[#625A5B] max-w-3xl leading-normal font-normal">
-          Monitor institutional hiring signals in real-time: stage funnel conversion, scorecard completion turnaround, panel calibration consensus, and pipeline evidence blind spots.
+          Monitor institutional hiring signals (static sample figures): stage funnel conversion, scorecard completion turnaround, panel calibration consensus, and pipeline evidence blind spots.
         </p>
       </div>
 
@@ -162,7 +163,7 @@ export const InsightsPage: React.FC = () => {
         {/* Metric 4: Audit Compliance */}
         <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 shadow-xs space-y-1.5 hover:border-[#7A1824] transition-colors">
           <span className="text-[10px] uppercase font-bold tracking-wider text-[#625A5B] block">
-            Audit Trail Compliance
+            Audit Trail Compliance <SimTag label="Fixed value" />
           </span>
           <div className="text-3xl font-bold font-mono text-[#7A1824]">100%</div>
           <p className="text-[12px] text-[#625A5B] leading-normal font-normal">

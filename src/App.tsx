@@ -61,6 +61,10 @@ const AppContent: React.FC = () => {
         {/* Global Header */}
         <Header onOpenNewRoleModal={() => setIsCreateRoleModalOpen(true)} />
 
+        <div role="note" className="shrink-0 px-6 py-1.5 bg-[#FFFBEB] border-b border-[#FDE68A] text-[11px] text-[#92400E]">
+          <strong>Portfolio prototype.</strong> People, evidence and figures are fictional or pre-written. No AI model is connected. Changes reset on refresh.
+        </div>
+
         {/* Scrollable Page Body */}
         <main className="flex-1 overflow-y-auto bg-[#FAF8F5]">
           {renderActivePage()}

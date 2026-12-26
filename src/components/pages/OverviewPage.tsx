@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   Users,
@@ -73,7 +74,7 @@ export const OverviewPage: React.FC = () => {
             Hiring Signal Overview
           </h1>
           <p className="text-[15px] text-[#625A5B] mt-2 max-w-2xl leading-normal font-normal">
-            Objective decision workspace for hiring teams. Surfaces verifiable transcript evidence, flags unassessed rubric blind spots, and highlights panel divergence while preserving human decision authority.
+            Objective decision workspace for hiring teams. Shows sample interview evidence, flags unassessed rubric blind spots, and highlights panel divergence while preserving human decision authority.
           </p>
         </div>
 
@@ -137,7 +138,7 @@ export const OverviewPage: React.FC = () => {
         <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 shadow-xs flex flex-col justify-between space-y-3">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold uppercase tracking-wider text-[#625A5B]">
-              Active Pipeline
+              Active Pipeline <SimTag label="Fixed" />
             </span>
             <span className="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F0EBE3] text-[#1B1718]">
               4 Roles
@@ -164,7 +165,7 @@ export const OverviewPage: React.FC = () => {
         <div className="bg-white border border-[#E5DFD7] rounded-xl p-5 shadow-xs flex flex-col justify-between space-y-3">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-bold uppercase tracking-wider text-[#625A5B]">
-              Evaluator Calibration
+              Evaluator Calibration <SimTag label="Fixed" />
             </span>
             <span className="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#ECFDF5] text-[#065F46]">
               High Alignment
@@ -226,7 +227,7 @@ export const OverviewPage: React.FC = () => {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2.5">
             <h2 className="text-[22px] font-bold text-[#1B1718] tracking-tight leading-[1.25]">
-              Active Hiring Funnel
+              Active Hiring Funnel <SimTag label="Sample data" />
             </h2>
             <span className="text-[12px] font-semibold text-[#625A5B] bg-[#F0EBE3] px-2.5 py-0.5 rounded-full border border-[#E5DFD7]">
               38 Candidates
@@ -299,7 +300,7 @@ export const OverviewPage: React.FC = () => {
                 Auditability Benchmark
               </div>
               <h2 className="text-[22px] font-bold text-[#1B1718] tracking-tight">
-                Role Competency Coverage Matrix
+                Role Competency Coverage Matrix <SimTag label="Sample data" />
               </h2>
             </div>
             <div className="text-right">
@@ -313,7 +314,7 @@ export const OverviewPage: React.FC = () => {
           </div>
 
           <p className="text-[14px] text-[#625A5B] leading-relaxed">
-            Measures the proportion of required role competencies supported by verbatim interview quotes and rubric ratings before debriefs. <strong className="text-[#1B1718]">This measures evidence collection rigor, not candidate quality.</strong>
+            Measures the proportion of required role competencies supported by sample interview quotes and rubric ratings before debriefs. <strong className="text-[#1B1718]">This measures evidence collection rigor, not candidate quality.</strong>
           </p>
 
           {/* Segmented Visual Bar */}
@@ -395,14 +396,14 @@ export const OverviewPage: React.FC = () => {
           <div className="flex items-center justify-between pb-4 border-b border-[#E5DFD7]">
             <div>
               <div className="text-[11px] uppercase tracking-wider font-bold text-[#625A5B]">
-                Live Operational Signals
+                Operational Signals
               </div>
               <h2 className="text-[22px] font-bold text-[#1B1718] tracking-tight">
-                Process Health Checks
+                Process Health Checks <SimTag label="Sample data" />
               </h2>
             </div>
             <span className="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#E5DFD7] text-[#625A5B]">
-              Real-Time
+              Sample data
             </span>
           </div>
 
@@ -568,7 +569,7 @@ export const OverviewPage: React.FC = () => {
               </h2>
             </div>
             <span className="text-[11px] font-semibold bg-[#FAF8F5] text-[#625A5B] px-2.5 py-0.5 rounded-full border border-[#E5DFD7] font-mono">
-              Live Feed
+              Sample feed
             </span>
           </div>
 

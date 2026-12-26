@@ -58,7 +58,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({ isOpen, onClose }) => {
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#0F5132] shrink-0 mt-0.5" />
                 <span>
-                  <strong>AI Assistance, Human Authority:</strong> AI synthesizes structured transcripts and highlights missing validation points, but never issues autonomous hire/reject decisions.
+                  <strong>No AI Connected, Human Authority:</strong> Summaries here are pre-written sample content. A future AI assistant could suggest gaps, but must never issue autonomous hire/reject decisions.
                 </span>
               </li>
               <li className="flex items-start gap-2">

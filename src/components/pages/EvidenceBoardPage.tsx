@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   Network,
@@ -396,7 +397,7 @@ export const EvidenceBoardPage: React.FC = () => {
                 {/* Bottom Card Footer */}
                 <div className="pt-3 border-t border-[#E5DFD7] flex items-center justify-between text-xs text-[#625A5B]">
                   <span className="flex items-center gap-1 font-mono text-[11px]">
-                    <Sparkles className="w-3 h-3 text-[#7A1824]" /> Traceable in transcripts
+                    <Sparkles className="w-3 h-3 text-[#7A1824]" /> Linked to sample notes
                   </span>
                   <span className="text-xs font-bold text-[#7A1824] group-hover:translate-x-1 transition-transform flex items-center gap-1">
                     Inspect Trace <ChevronRight className="w-3.5 h-3.5" />
@@ -459,7 +460,7 @@ export const EvidenceBoardPage: React.FC = () => {
                   {activeTraceEvidence.evidenceSummary}
                 </p>
                 <blockquote className="p-2.5 bg-[#FAF8F5] border-l-2 border-[#1E4620] rounded-r-lg text-[11px] text-[#1B1718] italic">
-                  "{activeTraceEvidence.evidenceQuote || 'Direct transcript quote is linked in candidate profile.'}"
+                  "{activeTraceEvidence.evidenceQuote || 'Sample quote is shown in the candidate profile.'}"
                 </blockquote>
               </div>
 

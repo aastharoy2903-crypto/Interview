@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   Users,
@@ -178,8 +179,8 @@ export const CandidateProfilePage: React.FC = () => {
   }> = {
     'Application': {
       evidenceSignals: 1,
-      scorecardStatus: 'System Verified',
-      interviewers: 'Automated Intake',
+      scorecardStatus: 'Sample status',
+      interviewers: 'Sample intake',
       disagreement: null,
       missingEvidence: null
     },
@@ -448,7 +449,7 @@ export const CandidateProfilePage: React.FC = () => {
                   <div className="mt-3 pt-3 border-t border-[#E5DFD7] space-y-2 text-xs">
                     <div className="p-3.5 bg-white rounded-lg border border-[#E5DFD7] space-y-1 shadow-2xs">
                       <span className="text-[10px] uppercase font-bold text-[#7A1824] block">
-                        Verbatim Transcript Quote
+                        Sample Interview Quote
                       </span>
                       <blockquote className="italic text-xs text-[#1B1718] leading-relaxed">
                         "{ev.evidenceQuote || 'No direct transcript quote recorded.'}"
@@ -686,7 +687,7 @@ export const CandidateProfilePage: React.FC = () => {
             }`}
           >
             <Sparkles className="w-3.5 h-3.5 text-[#7A1824]" />
-            <span>AI Evidence Insights</span>
+            <span>Sample Evidence Summary</span>
           </button>
           <button
             onClick={() => setActiveTab('decision')}
@@ -812,7 +813,7 @@ export const CandidateProfilePage: React.FC = () => {
                           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div className="space-y-1 bg-white p-3.5 rounded-lg border border-[#E5DFD7] shadow-2xs">
                               <span className="text-[10px] font-bold uppercase tracking-wider text-[#7A1824] block">
-                                Verbatim Transcript Quote
+                                Sample Interview Quote
                               </span>
                               <blockquote className="italic text-xs text-[#1B1718] leading-relaxed">
                                 "{ev.evidenceQuote || 'No direct transcript quote recorded.'}"
@@ -887,7 +888,7 @@ export const CandidateProfilePage: React.FC = () => {
             <div className="flex items-center justify-between">
               <div>
                 <h2 className="text-base font-bold text-[#1B1718]">
-                  Scorecards & Verbatim Interview Notes ({selectedCandidate.interviewNotes.length})
+                  Scorecards & Sample Interview Notes ({selectedCandidate.interviewNotes.length})
                 </h2>
                 <p className="text-xs text-[#625A5B]">
                   Direct logs from panelists submitted following structured interview guides.
@@ -942,13 +943,13 @@ export const CandidateProfilePage: React.FC = () => {
           </div>
         )}
 
-        {/* TAB 3: AI EVIDENCE SUMMARY */}
+        {/* TAB 3: PRE-WRITTEN SAMPLE SUMMARY */}
         {activeTab === 'ai_summary' && (
           <div className="space-y-4">
             <div className="p-4 bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl flex items-start space-x-3">
               <Sparkles className="w-5 h-5 text-[#7A1824] shrink-0 mt-0.5" />
               <div className="text-xs text-[#1B1718] leading-relaxed">
-                <strong>Transparent Evidence Extraction:</strong> Every point below links directly to verbatim candidate quotes from verified interview notes. Evaluators can confirm, challenge, or flag insights for committee review.
+                <strong>Pre-written sample summary (no AI):</strong> Each point cites a fictional source written for this demo. Evaluators can confirm, challenge, or flag insights for committee review.
               </div>
             </div>
 

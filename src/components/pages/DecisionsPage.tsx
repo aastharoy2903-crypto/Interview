@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   ShieldCheck,
@@ -108,7 +109,7 @@ export const DecisionsPage: React.FC = () => {
               Decision & Accountability Desk
             </h1>
             <p className="text-[14px] text-[#625A5B] mt-2 max-w-3xl leading-normal font-normal">
-              Mandatory documented rationale and verified evidence review ensure institutional transparency. AI surfaces signals and gaps; humans hold sole hiring authority.
+              Mandatory documented rationale and verified evidence review ensure institutional transparency. The workspace surfaces sample signals and gaps; humans hold sole hiring authority.
             </p>
           </div>
 
@@ -270,13 +271,13 @@ export const DecisionsPage: React.FC = () => {
           <div>
             <div className="flex items-center space-x-2 text-[11px] font-bold uppercase tracking-wider text-[#FCD34D]">
               <Sparkles className="w-3.5 h-3.5 text-[#FCD34D]" />
-              <span>Human Validation Required · AI Decision Safeguard</span>
+              <span>Human Validation Required · Decision Safeguard</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight mt-1 text-white">
               Human Review Required
             </h2>
             <p className="text-[13px] text-white/90 max-w-2xl leading-normal mt-1 font-normal">
-              AI does not recommend hiring or calculate acceptance probabilities. The hiring committee must resolve the following evidence inquiries before recording an official outcome.
+              This prototype does not recommend hiring or calculate acceptance probabilities. The hiring committee must resolve the following evidence inquiries before recording an official outcome.
             </p>
           </div>
 
@@ -322,7 +323,7 @@ export const DecisionsPage: React.FC = () => {
           {/* Question 3: Evidence to Review */}
           <div className="p-3.5 bg-white/10 rounded-xl border border-white/15 space-y-1">
             <span className="text-[10px] uppercase tracking-wider font-bold text-[#FEE2E2] block">
-              3. What evidence should the committee review?
+              3. What evidence should the committee review? <SimTag label="Fixed text" />
             </span>
             <p className="text-white/90 leading-relaxed text-[13px]">
               Audit the Product Case Assessment transcript and the take-home portfolio notes regarding customer problem framing and trade-offs.
@@ -425,7 +426,7 @@ export const DecisionsPage: React.FC = () => {
                 3. Mandatory Committee Written Rationale:
               </label>
               <p className="text-[12px] text-[#625A5B] mb-2 font-normal">
-                Explain the committee's reasoning based on role competencies. This will be permanently recorded in the candidate audit log.
+                Explain the committee's reasoning based on role competencies. It is kept for this session only and resets on refresh.
               </p>
               <textarea
                 rows={4}

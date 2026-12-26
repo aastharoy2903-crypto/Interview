@@ -223,7 +223,7 @@ export const Sidebar: React.FC = () => {
               <div className="flex items-start space-x-1.5 bg-[#F0EBE3] p-2.5 rounded-lg border border-[#E5DFD7]">
                 <Shield className="w-4 h-4 text-[#7A1824] shrink-0 mt-0.5" />
                 <div className="text-[11px] leading-snug">
-                  <span className="font-bold text-[#1B1718]">Governance Principle:</span> AI surfaces evidence & gaps. Humans hold sole hiring authority.
+                  <span className="font-bold text-[#1B1718]">Governance Principle:</span> Sample evidence and gaps only; no AI connected. Humans hold sole hiring authority.
                 </div>
               </div>
               <div className="flex items-center justify-between pt-1">
@@ -279,7 +279,7 @@ export const Sidebar: React.FC = () => {
               <div>
                 <h4 className="font-bold text-[#1B1718] mb-1.5">Core Product Principles:</h4>
                 <ul className="list-disc pl-4 space-y-1.5 text-[#625A5B]">
-                  <li><strong className="text-[#1B1718]">Evidence-First:</strong> Assessments point directly to verbatim candidate quotes and observable behaviors.</li>
+                  <li><strong className="text-[#1B1718]">Evidence-First:</strong> Assessments point directly to candidate quotes (fictional here) and observable behaviors.</li>
                   <li><strong className="text-[#1B1718]">Visual Completeness:</strong> Evidence coverage measures process completeness, never automated candidate rankings.</li>
                   <li><strong className="text-[#1B1718]">Human Authority:</strong> No automated rejections or scores. Final decisions require recorded written rationale.</li>
                 </ul>

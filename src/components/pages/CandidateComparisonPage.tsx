@@ -427,7 +427,7 @@ export const CandidateComparisonPage: React.FC = () => {
               Competency Evidence Overview
             </h2>
             <p className="text-xs text-[#625A5B] mt-0.5">
-              Candidates as columns, standardized rubrics as rows. Click any cell to inspect verbatim interview quotes and unverified gaps.
+              Candidates as columns, standardized rubrics as rows. Click any cell to inspect sample interview quotes and unverified gaps.
             </p>
           </div>
 
@@ -778,7 +778,7 @@ export const CandidateComparisonPage: React.FC = () => {
                 {activeEvidenceModal.evidence.evidenceQuote && (
                   <div className="space-y-1">
                     <span className="font-bold text-[#7A1824] uppercase text-[10px] tracking-wider block">
-                      Verbatim Transcript Quote:
+                      Sample Interview Quote:
                     </span>
                     <blockquote className="p-3.5 bg-white border-l-4 border-[#7A1824] rounded-r-xl text-xs italic text-[#1B1718] leading-relaxed shadow-xs">
                       "{activeEvidenceModal.evidence.evidenceQuote}"

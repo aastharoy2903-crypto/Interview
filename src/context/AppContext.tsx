@@ -151,7 +151,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         id: 'act-' + Date.now(),
         type: 'candidate_added',
         title: 'New Role Created',
-        description: `${newRole.title} opened with AI-structured competency framework.`,
+        description: `${newRole.title} opened with a competency framework.`,
         timestamp: 'Just now',
         roleTitle: newRole.title
       },
@@ -401,7 +401,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     addToast({
       type: 'info',
       title: 'Insight Updated',
-      message: `AI recommendation status set to "${status}".`
+      message: `Sample insight status set to "${status}".`
     });
   };
 

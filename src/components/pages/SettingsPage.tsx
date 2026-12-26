@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   ShieldCheck,
@@ -55,17 +56,17 @@ export const SettingsPage: React.FC = () => {
               </h2>
             </div>
             <p className="text-[13px] text-[#625A5B] leading-relaxed">
-              These hardcoded governance guardrails ensure that machine learning accelerates transcription and synthesis without degrading candidate fairness or replacing human judgment.
+              Design principles for this concept. No machine learning or transcription is implemented.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
               <div className="p-4 bg-[#FAF8F5] border border-[#E5DFD7] rounded-xl text-xs space-y-1.5 hover:border-[#7A1824] transition-colors">
                 <strong className="text-[#1B1718] flex items-center gap-1.5 font-bold text-[13px]">
                   <CheckCircle2 className="w-4 h-4 text-[#0F766E] shrink-0" />
-                  AI Surfaces Evidence, Humans Decide
+                  Tools Surface Evidence, Humans Decide
                 </strong>
                 <p className="text-[#625A5B] text-[12px] leading-normal font-normal">
-                  The model extracts quotes, highlights gaps, and flags disagreements. It never assigns numerical scores, candidate rankings, or pass/fail labels.
+                  No model is connected. A future assistant could surface quotes and gaps, and must never assign numerical scores, candidate rankings, or pass/fail labels.
                 </p>
               </div>
 
@@ -106,6 +107,7 @@ export const SettingsPage: React.FC = () => {
             onSubmit={handleSaveSettings}
             className="bg-white border border-[#E5DFD7] rounded-xl p-6 shadow-xs space-y-5"
           >
+            <p className="text-xs text-[#92400E]"><SimTag label="Mock controls" /> These settings are not wired to the rest of the app.</p>
             <div className="flex items-center space-x-2 pb-3 border-b border-[#E5DFD7]">
               <Sliders className="w-4 h-4 text-[#7A1824]" />
               <h3 className="text-xl font-bold text-[#1B1718] tracking-tight">

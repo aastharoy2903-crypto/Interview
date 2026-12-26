@@ -1,3 +1,4 @@
+import { SimTag } from '../common/SimTag';
 import React, { useState } from 'react';
 import {
   Sparkles,
@@ -45,10 +46,11 @@ export const CreateRoleModal: React.FC<CreateRoleModalProps> = ({ isOpen, onClos
 
   if (!isOpen) return null;
 
+  // Simulated: loads one fixed sample framework whatever the job description says. No model call.
   const handleAnalyzeWithAI = () => {
     setIsAnalyzing(true);
 
-    // Realistic deterministic extraction simulated after 900ms
+    // Fixed delay, then hard-coded sample content
     setTimeout(() => {
       setExtractedCompetencies([
         {
@@ -157,12 +159,12 @@ export const CreateRoleModal: React.FC<CreateRoleModalProps> = ({ isOpen, onClos
             </div>
             <div>
               <h2 className="font-bold text-base text-[#1B1718]">
-                {step === 'input' ? 'Create New Role & Extract Criteria' : 'Review & Approve Competency Framework'}
+                {step === 'input' ? 'Create New Role & Define Criteria' : 'Review & Approve Competency Framework'}
               </h2>
               <p className="text-xs text-[#625A5B]">
                 {step === 'input'
-                  ? 'Paste a job description; AI will extract structured competencies and rubric questions.'
-                  : 'Verify extracted criteria. Humans retain full editing control before publishing.'}
+                  ? 'Simulated step: a fixed Growth PM sample loads. Your job description is not analysed.'
+                  : 'Review and edit the sample criteria. It was not generated from your text.'}
               </p>
             </div>
           </div>
@@ -280,7 +282,7 @@ export const CreateRoleModal: React.FC<CreateRoleModalProps> = ({ isOpen, onClos
               <div className="bg-white p-3.5 rounded-xl border border-[#E5DFD7] flex items-start space-x-2.5 text-xs text-[#625A5B]">
                 <Sparkles className="w-4 h-4 text-[#7A1824] shrink-0 mt-0.5" />
                 <div>
-                  <span className="font-bold text-[#1B1718]">What AI extracts:</span> Core competencies, what to listen for in interviews, suggested rubric questions, and recommended stages. You can edit everything before finalizing.
+                  <span className="font-bold text-[#1B1718]">What this simulation does:</span> Loads the same pre-written competencies, listening cues and rubric questions, and recommended stages. You can edit everything before finalizing.
                 </div>
               </div>
             </div>
@@ -303,7 +305,7 @@ export const CreateRoleModal: React.FC<CreateRoleModalProps> = ({ isOpen, onClos
               <div>
                 <div className="flex items-center justify-between mb-2">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-[#625A5B]">
-                    Extracted Competencies ({extractedCompetencies.length})
+                    Sample Competencies ({extractedCompetencies.length})
                   </h3>
                   <button
                     onClick={() => {
@@ -443,12 +445,12 @@ export const CreateRoleModal: React.FC<CreateRoleModalProps> = ({ isOpen, onClos
               {isAnalyzing ? (
                 <>
                   <div className="w-3.5 h-3.5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                  <span>Extracting Competencies...</span>
+                  <span>Loading sample...</span>
                 </>
               ) : (
                 <>
                   <Sparkles className="w-3.5 h-3.5 text-white" />
-                  <span>Analyze Job Description with AI</span>
+                  <span>Load Sample Competencies (Simulated)</span>
                 </>
               )}
             </button>
